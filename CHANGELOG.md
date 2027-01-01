@@ -2,14 +2,43 @@
 
 All notable changes to this application will be documented in this file.
 
-This changelog format is based on [Keep a Changelog v1.1.0](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning v2.0.0](https://semver.org/spec/v2.0.0.html). All dates and time follow the standard [ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html) (YYYY-MM-DD).
+This changelog format is based on [Keep a Changelog v1.1.0](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning v2.0.0](https://semver.org/spec/v2.0.0.html). All dates follow the standard [ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html) (YYYY-MM-DD).
+
+
+## [0.1.10] - 2027-01-01
+Build output renamed. The app code is the same as 0.1.1.
+
+### Changed
+- The built program is now AirPodsUtilityApp.exe instead of AirPodsBattery.exe.
+- README.md and USERGUIDE.md: updated to the new program name.
+
+
+## [0.1.9] - 2027-01-01
+Build script fix and documentation corrections. The app code is the same as 0.1.1.
+
+### Fixed
+- build.cmd: now compiles airpods-utility-windows-app.cs, so the build no longer looks for the old filename.
+- PLAN.md: corrected the scanning description and replaced references to the separate probe tool.
+- USERGUIDE.md: corrected how AirPods are recognised and removed an outdated version number.
+- README.md: grammar.
+
+### Changed
+- build.cmd: the failure message now asks users to open an issue.
+- PLAN.md: removed the draft number and conversational wording.
+- README.md: added a link to the licence.
+- .gitignore: now excludes built programs.
 
 
 ## [0.1.8] - 2027-01-01
 Documentation only. The app code is the same as 0.1.1.
 
 ### Changed
-- Modified various text files for formatting improvements
+- Modified various text files for formatting improvements.
+- Renamed AirPodsBattery.cs to airpods-utility-windows-app.cs and renamed the app to AirPods Utility in the documents and source header.
+- Added a disclaimer to README.md.
+
+### Added
+- LICENCE.md (MIT) and .gitignore.
 
 
 ## [0.1.7] - 2027-01-01
@@ -17,8 +46,6 @@ Documentation only. The app code is the same as 0.1.1.
 
 ### Added
 - USERGUIDE.md: illustration of the tray icon and pop-up panel.
-
-### Restored
 - PLAN.md: design mock-up, first-draft design ideas, and the mini widget and Widgets board ideas.
 
 

@@ -19,11 +19,11 @@ A small system tray app that shows the battery level of Apple AirPods connected 
 
 1. Download the repository (**Code > Download ZIP**).
 2. Right-click the ZIP, choose **Properties**, tick **Unblock** if shown, then extract it.
-3. Double-click `build.cmd`. It creates `AirPodsBattery.exe` in the same directory.
-4. Run `AirPodsBattery.exe` and look for the bars near the clock. If they are hidden, click the **^** arrow and drag the icon onto the taskbar.
+3. Double-click `build.cmd`. It creates `AirPodsUtilityApp.exe` in the same directory.
+4. Run `AirPodsUtilityApp.exe` and look for the bars near the clock. If they are hidden, click the **^** arrow and drag the icon onto the taskbar.
 5. With the AirPods connected, put them in the case, open the lid and wait about 15 seconds.
 
-To use it on another PC, copy `AirPodsBattery.exe`.
+To use it on another PC, copy `AirPodsUtilityApp.exe`.
 
 ## 💻 Usage
 
@@ -45,16 +45,17 @@ Bars are green above 20%, orange-red at 20% or below, and grey when out of date.
 
 If no reading appears, right-click the icon, select **Write diagnostic log**, open the case and wait 30 seconds. The log is saved as `airpods-log.txt` beside the program in the same directory.
 
-> **Privacy:** the log can include the names of all connected Bluetooth devices and data from nearby Apple audio devices. Check it and remove personal details before attaching it to an issue.
+> [!WARNING]
+> **Privacy:** the log can include the names of all connected Bluetooth devices and data from nearby Apple audio devices.
 
 ## 📢 More
 
-See the [user guide](USERGUIDE.md) for more details on each feature and [CHANGELOG.md](CHANGELOG.md) for version history.
+See the [user guide](USERGUIDE.md) for more details on each feature and [changelog](CHANGELOG.md) for version history. Released under the [MIT License](LICENCE.md).
 
 
 ## ⚠️ Disclaimer
 
 > [!WARNING]
-> This application and project was developed with AI assistance. The software is provided "as is" without any warranty. DDITTech is not responsible for any errors, damages, or misuse resulting from the use of this application.
+> This application and project were developed with AI assistance. The software is provided "as is" without any warranty. DDITTech is not responsible for any errors, damages, or misuse resulting from the use of this application.
 
 *This project is not affiliated with or endorsed by Apple.*
