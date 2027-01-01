@@ -2,6 +2,7 @@
 
 A small system tray app that shows the battery level of Apple AirPods connected to your PC. It runs entirely on the computer, with no network code and no third-party libraries.
 
+
 ## 🌟 Features
 
 - Tray icon with three bars for left, right, and case (one for AirPods Max)
@@ -10,10 +11,12 @@ A small system tray app that shows the battery level of Apple AirPods connected 
 - Follows the Windows light or dark theme
 - Optional diagnostic log
 
+
 ## 📝 Requirements
 
 - 64-bit Windows 11
 - Nothing else to install: it builds with the C# 5 compiler included in Windows
+
 
 ## 🏗️ Build and run
 
@@ -25,6 +28,7 @@ A small system tray app that shows the battery level of Apple AirPods connected 
 
 To use it on another PC, copy `AirPodsUtilityApp.exe`.
 
+
 ## 💻 Usage
 
 - **Hover** over the icon to see the percentages.
@@ -32,6 +36,7 @@ To use it on another PC, copy `AirPodsUtilityApp.exe`.
 - **Right-click** for Open, Write diagnostic log and Exit.
 
 Bars are green above 20%, orange-red at 20% or below, and grey when out of date.
+
 
 ## 🔖 Limitations
 
@@ -41,14 +46,15 @@ Bars are green above 20%, orange-red at 20% or below, and grey when out of date.
 - Model names and numbers are built into the app and may be incomplete.
 - There are no notifications or history, and it does not automatically start with Windows.
 
+
 ## 🔧 Troubleshooting
 
 If no reading appears, right-click the icon, select **Write diagnostic log**, open the case and wait 30 seconds. The log is saved as `airpods-log.txt` beside the program in the same directory.
 
-> [!WARNING]
 > **Privacy:** the log can include the names of all connected Bluetooth devices and data from nearby Apple audio devices.
 
-## 📢 More
+
+## 📢 More Information
 
 See the [user guide](USERGUIDE.md) for more details on each feature and [changelog](CHANGELOG.md) for version history. Released under the [MIT License](LICENCE.md).
 
