@@ -5,7 +5,9 @@ A small system tray app that shows the battery level of Apple AirPods connected 
 
 ## 🌟 Features
 
-- Tray icon with three bars for left, right, and case (one for AirPods Max)
+- Tray icon in three styles: bars, percentage or AirPods shape
+- AirPods and case graphics, charging and "last seen" labels, and a low battery icon
+- History tab with a 24-hour chart
 - Pop-up panel with model name, model numbers, connection status, levels, and charging state
 - Greyed-out values when a reading is old or the AirPods are disconnected
 - Follows the Windows light or dark theme
@@ -33,7 +35,7 @@ To use it on another PC, copy `AirPodsUtilityApp.exe`.
 
 - **Hover** over the icon to see the percentages.
 - **Left-click** to open the panel. Click elsewhere to close it.
-- **Right-click** for Open, Write diagnostic log and Exit.
+- **Right-click** for Open, Tray icon style, Write diagnostic log and Exit.
 
 Bars are green above 20%, orange-red at 20% or below, and grey when out of date.
 
@@ -44,7 +46,7 @@ Bars are green above 20%, orange-red at 20% or below, and grey when out of date.
 - Another pair of the same model nearby could be mistaken for yours.
 - The broadcast format is not published by Apple, so a firmware update could stop readings.
 - Model names and numbers are built into the app and may be incomplete.
-- There are no notifications or history, and it does not automatically start with Windows.
+- There are no Windows notifications, and it does not automatically start with Windows.
 
 
 ## 🔧 Troubleshooting

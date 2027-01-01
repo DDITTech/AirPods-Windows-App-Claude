@@ -5,6 +5,20 @@ All notable changes to this application will be documented in this file.
 This changelog format is based on [Keep a Changelog v1.1.0](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning v2.0.0](https://semver.org/spec/v2.0.0.html). All dates and time follow the standard [ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html) (YYYY-MM-DD).
 
 
+## [0.2.0] - 2027-01-01
+Display and history improvements. Not yet confirmed to compile on Windows.
+
+### Added
+- Tray icon styles: bars, percentage and AirPods shape.
+- AirPods and case graphics and rounded bars in the panel.
+- Charging and "last seen" labels for each item.
+- Low battery icon in the panel and red dot on the tray icon.
+- History tab with a 24-hour chart, saved for 7 days.
+
+### Changed
+- README.md, USERGUIDE.md and .gitignore: updated for the new features.
+
+
 ## [0.1.10] - 2027-01-01
 Build output renamed. The app code is the same as 0.1.1.
 
