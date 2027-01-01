@@ -2,7 +2,7 @@
 
 ## Installing and starting
 
-1. Unblock and extract the zip, then double-click `build.cmd` to create `AirPodsBattery.exe`. It needs 64-bit Windows 11 and nothing else installed.
+1. Unblock and extract the zip, then double-click `build.cmd` to create `AirPodsUtilityApp.exe`. It needs 64-bit Windows 11 and nothing else installed.
 2. Double-click the program. Only one copy runs at a time, and it does not automatically start with Windows.
 3. To move it to another PC, copy the `.exe`.
 
@@ -20,7 +20,7 @@ Pop-up panel
 │                                      │
 │ Left     ████████░░   80%            │
 │ Right    ███████░░░   70%            │
-│ Case     █████░░░░░   50% ⚡          │
+│ Case     █████░░░░░   50% ⚡         │
 │                                      │
 │ Last update 01/01/2027 14:05         │
 └──────────────────────────────────────┘
@@ -62,7 +62,7 @@ The panel follows the Windows light or dark app theme.
 ## How readings behave
 
 - The app checks the connection every 5 seconds and accepts broadcasts only while AirPods are connected.
-- AirPods are recognised by Apple’s device ID, or by “AirPods” in their name.
+- AirPods are recognised by Apple’s device ID together with a model code the app knows, or by “AirPods” in their name.
 - Levels come in 10% steps.
 - A value turns grey 2 minutes after it was last received. If one part stops reporting, its last value stays.
 - Very weak signals are ignored. When the model is known, other models are ignored, and stronger signals are preferred. A nearby pair of the same model could still be mistaken for yours.
@@ -71,4 +71,4 @@ The panel follows the Windows light or dark app theme.
 
 ## Privacy and limits
 
-The app has no network code. Version 0.1.1 has no warnings, notifications, settings screen, history or audio controls. The diagnostic log can include the names of connected Bluetooth devices and data from nearby Apple audio devices.
+The app has no network code. The app has no warnings, notifications, settings screen, history or audio controls. The diagnostic log can include the names of connected Bluetooth devices and data from nearby Apple audio devices.
