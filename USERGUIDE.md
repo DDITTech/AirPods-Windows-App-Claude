@@ -6,50 +6,31 @@
 2. Double-click the program. Only one copy runs at a time, and it does not automatically start with Windows.
 3. To move it to another PC, copy the `.exe`.
 
-## What it looks like
-
-An illustration of the layout with example values.
-
-```
-Tray icon (left, right, case)     █ █ ▄
-
-Pop-up panel
-┌──────────────────────────────────────┐
-│ AirPods 4                            │
-│ ● Connected · A3050 / A3053 / A3054  │
-│                                      │
-│ Left     ████████░░   80%            │
-│ Right    ███████░░░   70%            │
-│ Case     █████░░░░░   50% ⚡          │
-│                                      │
-│ Last update 01/01/2027 14:05         │
-└──────────────────────────────────────┘
-```
-
 ## Tray icon
 
-- Three upright bars show left, right and case, in that order. Bar height is the battery level. AirPods Max has one bar.
-- Green means above 20%, orange-red means 20% or below, and grey means the reading is old or the AirPods are not connected.
-- Hover to see the percentages. If disconnected, the text ends with “(not connected)”.
-- If you cannot see it, click the **^** arrow near the clock and drag the icon onto the taskbar.
+Right-click the icon and choose **Tray icon style**. Your choice is remembered.
+
+| Style | What it shows |
+| --- | --- |
+| Bars | Left, right and case as three bars (one for AirPods Max) |
+| Percentage | The lower of the two earbud levels as a number |
+| AirPods shape | Two earbuds, each coloured by its level (headphones for AirPods Max) |
+
+Green means above 20%, orange-red 20% or below, and grey out of date. A red dot means something is low and not charging. Hover to see all percentages.
 
 ## Pop-up panel
 
-Left-click the icon to open the panel at the bottom right of the screen. Click anywhere else to close it.
+Left-click the icon to open the panel, and click elsewhere to close it. It has two tabs.
 
-| Panel item | What it shows |
-| --- | --- |
-| Title | Model name, or “Unknown model” with its code; “AirPods” before the first detection |
-| Status line | Connected or Not connected, and the possible model numbers for that model |
-| Left, Right, Case | Level bar and percentage; `--` if never received |
-| Lightning symbol | That item was charging at its latest fresh reading |
-| Bottom line | Time of the latest reading, or a prompt to open the case |
+- **Battery:** a graphic, level bar and percentage for each earbud and the case. The label reads Charging, Low battery, Seen just now, Last seen (time) ago or Not seen yet. A red battery icon marks 20% or below.
+- **History:** a chart of the last 24 hours for the current model. Gaps mean no readings. Up to 7 days are saved in `airpods-history.csv` beside the program; delete that file while the app is closed to clear it.
 
-The panel follows the Windows light or dark app theme.
+There are no Windows notifications.
 
 ## Right-click menu
 
 - **Open** shows the panel.
+- **Tray icon style** changes the icon.
 - **Write diagnostic log** turns logging on or off. It is off each time the app starts. The log, `airpods-log.txt`, is saved beside the program and stops growing at about 1 MB.
 - **Exit** closes the app.
 
@@ -71,4 +52,4 @@ The panel follows the Windows light or dark app theme.
 
 ## Privacy and limits
 
-The app has no network code. The app has no warnings, notifications, settings screen, history or audio controls. The diagnostic log can include the names of connected Bluetooth devices and data from nearby Apple audio devices.
+The app has no network code. The app has no warnings, notifications, settings screen or audio controls. The diagnostic log can include the names of connected Bluetooth devices and data from nearby Apple audio devices.
