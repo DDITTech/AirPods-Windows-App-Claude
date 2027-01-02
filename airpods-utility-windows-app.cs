@@ -1,4 +1,4 @@
-// AirPods Utility Windows App v0.2.0 - local only, no network code. Written for the C# 5 compiler built into Windows.
+// AirPods Utility Windows App v1.1.0
 
 using System;
 using System.Collections.Generic;
